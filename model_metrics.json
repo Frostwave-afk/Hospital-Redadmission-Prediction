@@ -1,0 +1,12 @@
+{
+  "best_model": "XGBoost",
+  "test_auc_roc": 0.7053502994219594,
+  "test_f1": 0.6232043044454892,
+  "test_precision": 0.5962614954018393,
+  "test_recall": 0.6526972316446,
+  "train_size": 81613,
+  "test_size": 20153,
+  "total_features": 148,
+  "train_patients": 57214,
+  "test_patients": 14304
+}
